@@ -3,7 +3,7 @@
   <a>
     <picture>
       <source media="(max-width: 600px)" srcset="assets/title-mobile.png">
-      <img src="assets/title.png" width="100%" alt="Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models. Tomoya Wakayama and Sudipto Banerjee. Code for reproducing the paper’s numerical experiments and checking its mathematical results in Lean.">
+      <img src="assets/title.png" width="100%" alt="**Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models**. Tomoya Wakayama and Sudipto Banerjee. Code for reproducing the paper’s numerical experiments and checking its mathematical results in Lean.">
     </picture>
   </a><br>
   <a href="experiments/README.md">
