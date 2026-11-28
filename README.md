@@ -1,30 +1,27 @@
-# Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models
-
-Companion code for the paper by Tomoya Wakayama and Sudipto Banerjee.
-
-## Experiments
-
-The Python code covers the Gaussian simulation and the agricultural field analysis. To regenerate seven tables and two figures from the saved estimates, run the following from the repository root.
-
-```sh
-cd experiments
-python3.13 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python paper.py
-```
-
-The results are written to `experiments/output/paper/`. For commands to refit the Gaussian encoders, rerun the field analysis, or compare amortized methods, see the [experiment guide](experiments/README.md).
-
-## Lean proofs
-
-With Elan installed, run the following from the repository root to build the proofs and inspect their axiom dependencies.
-
-```sh
-cd lean
-lake exe cache get
-lake build
-lake env lean Axioms.lean
-```
-
-The [theorem index](lean/VERIFICATION.md) maps the paper’s results to Lean declarations and states the assumptions and scope of verification.
+<p>
+  <!-- Paper link: add href="..." to the anchor below when the paper URL is available. -->
+  <a>
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/title-mobile.png">
+      <img src="assets/title.png" width="100%" alt="Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models. Tomoya Wakayama and Sudipto Banerjee. Code for reproducing the paper’s numerical experiments and checking its mathematical results in Lean.">
+    </picture>
+  </a><br>
+  <a href="experiments/README.md">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/experiments-mobile.png">
+      <img src="assets/experiments.png" width="100%" alt="Experiments — Gaussian simulations and agricultural field trials.">
+    </picture>
+  </a><br>
+  <a href="lean/README.md">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/proofs-mobile.png">
+      <img src="assets/proofs.png" width="100%" alt="Lean proofs — Build instructions and the paper’s theorem index.">
+    </picture>
+  </a><br>
+  <a href="LICENSE">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/license-mobile.png">
+      <img src="assets/license.png" width="100%" alt="MIT License. Copyright 2026 Tomoya Wakayama.">
+    </picture>
+  </a>
+</p>
