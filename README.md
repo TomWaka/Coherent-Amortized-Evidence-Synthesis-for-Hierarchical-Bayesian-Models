@@ -1,5 +1,5 @@
 <p>
-  <!-- Paper link: add href="..." to the anchor below when the paper URL is available. -->
+  <!-- Paper link: add href="https://scholar.google.com" to the anchor below when the paper URL is available. -->
   <a>
     <picture>
       <source media="(max-width: 600px)" srcset="assets/title-mobile.png">
