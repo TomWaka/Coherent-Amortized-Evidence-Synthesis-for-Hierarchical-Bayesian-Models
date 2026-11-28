@@ -1,0 +1,13 @@
+method,seed,layout,truth,stream,tv,status
+CAMEL,7707,observed,,,0.0577453063409712,converged
+CAMEL,8808,observed,,,0.0479514799862389,converged
+CAMEL,9909,observed,,,0.0533288543412627,converged
+NRE-C,121201,observed,,,0.3496679569104159,converged
+NRE-C,121202,observed,,,0.3733934115653335,converged
+NRE-C,121203,observed,,,0.4928206321104401,converged
+NRE-W,122201,observed,,,0.374124899636692,converged
+NRE-W,122202,observed,,,0.2486246605906225,converged
+NRE-W,122203,observed,,,0.4100698124563543,converged
+BayesFlow,141201,observed,,,0.4238320520850188,converged
+BayesFlow,141202,observed,,,0.415255006028319,converged
+BayesFlow,141203,observed,,,0.4447992520133643,converged

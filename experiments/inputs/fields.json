@@ -1,0 +1,523 @@
+[
+  {
+    "field": "F01",
+    "dataset": "iyer.wheat.uniformity",
+    "recording": "iyer.wheat.uniformity",
+    "crop": "wheat",
+    "response": "yield",
+    "n": 96,
+    "sha256": "89f9f712b7e363dd5000e1ff8c5d8fb9ac8de99e4fc8689a49828c9b695aa70c",
+    "geometry": {
+      "shape": [
+        25,
+        80
+      ],
+      "spacing": [
+        5,
+        5
+      ],
+      "unit": "foot"
+    }
+  },
+  {
+    "field": "F02",
+    "dataset": "tulaikow.wheat.uniformity",
+    "recording": "tulaikow.wheat.uniformity::season=summer",
+    "crop": "wheat",
+    "response": "yield",
+    "n": 96,
+    "sha256": "19aed4de3f9010c5137a501b95178ba5c138ebc2568d29b66cbc542ddf024c83",
+    "geometry": {
+      "shape": [
+        16,
+        15
+      ],
+      "spacing": [
+        7,
+        7
+      ],
+      "unit": "foot",
+      "filter": {
+        "season": "summer"
+      }
+    }
+  },
+  {
+    "field": "F03",
+    "dataset": "kadam.millet.uniformity",
+    "recording": "kadam.millet.uniformity::year=1933",
+    "crop": "millet",
+    "response": "yield",
+    "n": 80,
+    "sha256": "9c07a79c2deb5278c61abade98874b00d631ad3a6e16beaff7e57bfdbc220338",
+    "geometry": {
+      "shape": [
+        10,
+        8
+      ],
+      "spacing": [
+        16.5,
+        33
+      ],
+      "unit": "foot",
+      "filter": {
+        "year": 1933
+      }
+    }
+  },
+  {
+    "field": "F04",
+    "dataset": "khin.rice.uniformity",
+    "recording": "khin.rice.uniformity",
+    "crop": "rice",
+    "response": "yield",
+    "n": 96,
+    "sha256": "6f32a65ccb12411fca7096772b191f4f96a8f7dace8d2b87a30af004e97419d1",
+    "geometry": {
+      "shape": [
+        36,
+        30
+      ],
+      "spacing": [
+        3,
+        3
+      ],
+      "unit": "foot"
+    }
+  },
+  {
+    "field": "F05",
+    "dataset": "gomez.rice.uniformity",
+    "recording": "gomez.rice.uniformity",
+    "crop": "rice",
+    "response": "yield",
+    "n": 96,
+    "sha256": "8a43b270dcae466c568762287887115c1328ad58c7cef224ee277ef41e8a8385",
+    "geometry": {
+      "shape": [
+        36,
+        18
+      ],
+      "spacing": [
+        1,
+        1
+      ],
+      "unit": "metre"
+    }
+  },
+  {
+    "field": "F06",
+    "dataset": "lord.rice.uniformity",
+    "recording": "lord.rice.uniformity::field=10",
+    "crop": "rice",
+    "response": "grain",
+    "n": 70,
+    "sha256": "67ea2f70d639a888c78b5dc4cd10363307cb95a107766f11042909e9121834a6",
+    "geometry": {
+      "shape": [
+        14,
+        5
+      ],
+      "spacing": [
+        10,
+        10
+      ],
+      "unit": "foot",
+      "filter": {
+        "field": 10
+      }
+    }
+  },
+  {
+    "field": "F07",
+    "dataset": "bose.multi.uniformity",
+    "recording": "bose.multi.uniformity::year=1930,crop=barley",
+    "crop": "barley",
+    "response": "yield",
+    "n": 96,
+    "sha256": "10a1cc7448ab6f19a7d0e09c0cd74a2bbcc9512bf90a674dcf08a4fa83b15402",
+    "geometry": {
+      "shape": [
+        26,
+        15
+      ],
+      "spacing": [
+        4,
+        4
+      ],
+      "unit": "foot",
+      "filter": {
+        "year": 1930,
+        "crop": "barley"
+      }
+    }
+  },
+  {
+    "field": "F08",
+    "dataset": "jegorow.oats.uniformity",
+    "recording": "jegorow.oats.uniformity",
+    "crop": "oats",
+    "response": "yield",
+    "n": 96,
+    "sha256": "f08f3b4f865f3b94e98c9e9dffd046d36b46c1ae2521b484bd741e21915c97bc",
+    "geometry": {
+      "shape": [
+        30,
+        8
+      ],
+      "spacing": [
+        7,
+        7
+      ],
+      "unit": "foot"
+    }
+  },
+  {
+    "field": "F09",
+    "dataset": "athulya.rice.uniformity",
+    "recording": "athulya.rice.uniformity",
+    "crop": "rice",
+    "response": "yield",
+    "n": 96,
+    "sha256": "f23e50534d4e8278af1760c8a2478d32774c23276390b015fe6ba537276824ce",
+    "geometry": {
+      "shape": [
+        20,
+        20
+      ],
+      "spacing": [
+        1.2,
+        1.2
+      ],
+      "unit": "metre"
+    }
+  },
+  {
+    "field": "F10",
+    "dataset": "bradley.multi.uniformity",
+    "recording": "bradley.multi.uniformity::crop=maize,season=3",
+    "crop": "maize",
+    "response": "yield",
+    "n": 96,
+    "sha256": "41e3c8c85454407a99026cb6e35a4c03095989a13a6b4b1996bf50c0e28f71f2",
+    "geometry": {
+      "shape": [
+        11,
+        10
+      ],
+      "spacing": [
+        33,
+        33
+      ],
+      "unit": "foot",
+      "gap_x": 4,
+      "gap_y": 7,
+      "special_gap_x": {
+        "5": 10
+      },
+      "special_gap_y": {
+        "10": 14
+      },
+      "filter": {
+        "season": 3,
+        "crop": "maize"
+      }
+    }
+  },
+  {
+    "field": "F11",
+    "dataset": "goulden.barley.uniformity",
+    "recording": "goulden.barley.uniformity",
+    "crop": "barley",
+    "response": "yield",
+    "n": 96,
+    "sha256": "5513040ecf852f605f2f75d30dd9b7a678202d83bb916b15b305cd3751052fa0",
+    "geometry": {
+      "shape": [
+        48,
+        48
+      ],
+      "spacing": [
+        3,
+        3
+      ],
+      "unit": "foot"
+    }
+  },
+  {
+    "field": "F12",
+    "dataset": "kulkarni.sorghum.uniformity",
+    "recording": "kulkarni.sorghum.uniformity::year=1930",
+    "crop": "sorghum",
+    "response": "yield",
+    "n": 96,
+    "sha256": "9cd60d9407af57106c0e9c0f063155686922b600b94d2e7a378c44dfe479f1d4",
+    "geometry": {
+      "shape": [
+        40,
+        4
+      ],
+      "spacing": [
+        72.5,
+        3.75
+      ],
+      "unit": "foot",
+      "filter": {
+        "year": 1930
+      }
+    }
+  },
+  {
+    "field": "F13",
+    "dataset": "saunders.maize.uniformity",
+    "recording": "saunders.maize.uniformity::year=1929",
+    "crop": "maize",
+    "response": "yield",
+    "n": 96,
+    "sha256": "3eacd8e2bdf63d4179e474427c0c6bcfc27c4c383c9e47ef8e0e1208fba3d2ca",
+    "geometry": {
+      "shape": [
+        250,
+        4
+      ],
+      "spacing": [
+        30,
+        3
+      ],
+      "unit": "foot",
+      "filter": {
+        "year": 1929
+      }
+    }
+  },
+  {
+    "field": "F14",
+    "dataset": "sawyer.multi.uniformity",
+    "recording": "sawyer.multi.uniformity::year=1925,crop=wheat_grain",
+    "crop": "wheat",
+    "response": "yield",
+    "n": 47,
+    "sha256": "81f8cf67ba355e43d85c6fc2959e570a29daccf71911ef63a4afce2645930069",
+    "geometry": {
+      "shape": [
+        6,
+        8
+      ],
+      "spacing": [
+        66,
+        66
+      ],
+      "unit": "foot",
+      "filter": {
+        "year": 1925,
+        "crop": "wheat_grain"
+      }
+    }
+  },
+  {
+    "field": "F15",
+    "dataset": "smith.wheat.uniformity",
+    "recording": "smith.wheat.uniformity",
+    "crop": "wheat",
+    "response": "yield",
+    "n": 96,
+    "sha256": "cee89eafe23702f5ab5e7eedc26052caea7a8717f01b7b11abc87a7218cef0cc",
+    "geometry": {
+      "shape": [
+        30,
+        36
+      ],
+      "spacing": [
+        1,
+        0.5
+      ],
+      "unit": "foot"
+    }
+  },
+  {
+    "field": "F16",
+    "dataset": "ansari.wheat.uniformity",
+    "recording": "ansari.wheat.uniformity",
+    "crop": "wheat",
+    "response": "yield",
+    "n": 96,
+    "sha256": "3fd6890ff9455d815eadc1bc86d22171d04eab4a3cf9dc7e6d88d8795caa3b1a",
+    "geometry": {
+      "shape": [
+        8,
+        96
+      ],
+      "spacing": [
+        2.25,
+        20
+      ],
+      "unit": "foot"
+    }
+  },
+  {
+    "field": "F17",
+    "dataset": "mcclelland.corn.uniformity",
+    "recording": "mcclelland.corn.uniformity",
+    "crop": "maize",
+    "response": "yield",
+    "n": 96,
+    "sha256": "961498f02aeca35a11bd7146903a27f7fae9ae91cb6a4df6b00978faa4ee6d72",
+    "geometry": {
+      "shape": [
+        219,
+        2
+      ],
+      "spacing": [
+        66,
+        3.6666666666666665
+      ],
+      "unit": "foot"
+    }
+  },
+  {
+    "field": "F18",
+    "dataset": "coombs.rice.uniformity",
+    "recording": "coombs.rice.uniformity",
+    "crop": "rice",
+    "response": "yield",
+    "n": 54,
+    "sha256": "ae12e749c5409ab5c672bd0880cd82340f70ef5fb634166a83cacf3aa9b42196",
+    "geometry": {
+      "shape": [
+        18,
+        3
+      ],
+      "spacing": [
+        33,
+        33
+      ],
+      "unit": "foot"
+    }
+  },
+  {
+    "field": "F19",
+    "dataset": "vishnaadevi.rice.uniformity",
+    "recording": "vishnaadevi.rice.uniformity",
+    "crop": "rice",
+    "response": "yield",
+    "n": 96,
+    "sha256": "ce45a3735a3f9142b11c0ce9084a5b10d0ea2bae902d257e1ba5e97709f316c4",
+    "geometry": {
+      "shape": [
+        24,
+        12
+      ],
+      "spacing": [
+        1,
+        1
+      ],
+      "unit": "metre"
+    }
+  },
+  {
+    "field": "F20",
+    "dataset": "lessman.sorghum.uniformity",
+    "recording": "lessman.sorghum.uniformity",
+    "crop": "sorghum",
+    "response": "yield",
+    "n": 96,
+    "sha256": "6d41b87d0a77c9cef87fe548936d2a9a84a8d50a61435ab0d330a13601f4d0e5",
+    "geometry": {
+      "shape": [
+        60,
+        44
+      ],
+      "spacing": [
+        3.3333333333333335,
+        5
+      ],
+      "unit": "foot",
+      "col_offset": 3
+    }
+  },
+  {
+    "field": "F21",
+    "dataset": "lehmann.rice.uniformity",
+    "recording": "lehmann.rice.uniformity::year=1905",
+    "crop": "rice",
+    "response": "yield",
+    "n": 51,
+    "sha256": "b689b28f326fb5be5a6ad501cdb9513b2b68e9826be53466e16d008a70756154",
+    "geometry": {
+      "shape": [
+        17,
+        3
+      ],
+      "spacing": [
+        200,
+        50
+      ],
+      "unit": "link",
+      "row": "plot",
+      "col": "range",
+      "filter": {
+        "year": 1905
+      }
+    }
+  },
+  {
+    "field": "F22",
+    "dataset": "day.wheat.uniformity",
+    "recording": "day.wheat.uniformity",
+    "crop": "wheat",
+    "response": "grain",
+    "n": 96,
+    "sha256": "524075a613e905d12984ba73375cc73e5cfdadd91f2db2011c709467c02d210a",
+    "geometry": {
+      "shape": [
+        100,
+        31
+      ],
+      "spacing": [
+        5,
+        0.6666666666666666
+      ],
+      "unit": "foot"
+    }
+  },
+  {
+    "field": "F23",
+    "dataset": "masood.rice.uniformity",
+    "recording": "masood.rice.uniformity",
+    "crop": "rice",
+    "response": "yield",
+    "n": 96,
+    "sha256": "aa6002f619b9c9f8bad8d2f83cf2b845ace4f79850dad1633c1e59794cc78625",
+    "geometry": {
+      "shape": [
+        24,
+        12
+      ],
+      "spacing": [
+        1,
+        1
+      ],
+      "unit": "metre"
+    }
+  },
+  {
+    "field": "F24",
+    "dataset": "jones.corn.uniformity",
+    "recording": "jones.corn.uniformity",
+    "crop": "maize",
+    "response": "yield",
+    "n": 96,
+    "sha256": "f0662370743db254dcc9477ed0e85cb09b3ce4a4d673f2dfd046c117d4f1f675",
+    "geometry": {
+      "shape": [
+        12,
+        12
+      ],
+      "spacing": [
+        4.6,
+        3
+      ],
+      "unit": "metre"
+    }
+  }
+]
