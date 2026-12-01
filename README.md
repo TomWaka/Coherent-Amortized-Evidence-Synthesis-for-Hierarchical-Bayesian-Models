@@ -4,7 +4,7 @@
     <img src="assets/title.png" width="100%" alt="Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models. Tomoya Wakayama and Sudipto Banerjee.">
   </picture><br>
   <!-- Replace this temporary Google Scholar URL with the paper URL when available. -->
-  <a href="https://scholar.google.com">
+  <a href="">
     <picture>
       <source media="(max-width: 600px)" srcset="assets/paper-mobile.png">
       <img src="assets/paper.png" width="100%" alt="Paper">
